@@ -1,0 +1,25 @@
+#outer {
+    border: 2px solid;
+    height: 400px;
+    width: 500px;
+    background-color: chartreuse;
+}
+
+#inner {
+    border: 2px solid;
+    height: 300px;
+    width: 400px;
+    margin: 45px;
+    background-color: aqua;
+
+}
+
+#inner select,
+result,
+input,
+
+button {
+    margin-left: 50px;
+    margin-top: 30px;
+    padding: 5px;
+}

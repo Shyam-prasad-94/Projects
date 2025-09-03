@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title> TechAcademy | Home</title>
+  <link rel="icon" type="image/x-icon" href="Assests/images/tech-logo.png">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    .para {
+      color: black;
+      text-align: justify;
+      padding: 50px;
+      margin-left: 50px;
+      margin-right: 50px;
+    }
+
+    .carousel-caption {
+      color: rgb(13, 110, 253);
+      padding: 20px;
+      border-radius: 10px;
+      bottom: 1%;
+      font-size: 30px;
+    }
+  </style>
+</head>
+
+<body style="padding-top: 100px;">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"> <i class="fa-solid fa-graduation-cap"></i>TechAcademy</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="instructors.html">Instructors</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Account</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="login.html">Login</a></li>
+              <li><a class="dropdown-item" href="register.html">Register</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- navbar ends -->
+
+  <!-- Content -->
+  <div class="container mt-5 text-center">
+    <h1>Welcome to TechAcademy</h1>
+    <p>Your gateway to mastering modern technology. Learn coding, AI, web development and more with us!</p>
+  </div>
+  <!-- content ends -->
+
+  <!-- carousel starts here -->
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="./Assests/images/Tech students learning online.jpg" class="d-block w-100"
+          alt="Students learning online at TechAcademy">
+        <div class="carousel-caption d-none d-md-block">
+          <!-- <h5>First</h5> -->
+          <p>"Empowering Future Innovators Through Technology Education."</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="./Assests/images/Laptop on desk with code editor open.jpg" class="d-block w-100"
+          alt="Students learning online at TechAcademy">
+        <div class="carousel-caption d-none d-md-block">
+          <!-- <h5>Second</h5> -->
+          <p>"Learn from industry experts. Code your future today!"</p>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="./Assests/images/Group of people attending an online.jpg" class="d-block w-100"
+          alt="Students learning online at TechAcademy">
+        <div class="carousel-caption d-none d-md-block">
+          <!-- <h5>Third</h5> -->
+          <p>"Start Your Tech Journey with Expert Guidance and Real-World Skills."</p>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+  <!-- carousel ends here -->
+
+
+  <p class="para px-3 px-md-5">
+    <strong style="color: #0d6efd;font-size:larger;">TechAcademy,</strong> we believe that technology education
+    should
+    be accessible, engaging, and career-focused. Whether
+    you're a student, a working professional, or someone looking to switch careers, our platform is designed to help
+    you
+    build strong technical skills from the ground up. We offer a wide range of beginner to advanced-level courses in
+    web
+    development, Python programming, data science, artificial intelligence, and more. Our curriculum is crafted by
+    industry experts and updated regularly to reflect the latest trends and tools in tech.
+
+    What sets TechAcademy apart is our project-based approach to learning. Every course includes hands-on projects
+    that
+    help you apply what you learn in real-world scenarios. You’ll also have access to experienced instructors who
+    are
+    committed to your success. With flexible online classes, live mentoring sessions, and certification
+    opportunities,
+    we make sure you're industry-ready by the time you finish your course.
+
+    Join thousands of learners who have transformed their careers with TechAcademy. Explore our platform, choose
+    your
+    course, and take the first step toward a successful tech career. Learning to code has never been this
+    interactive,
+    affordable, and effective!
+  </p>
+
+  <!-- para end -->
+
+  <!-- roadmap start-->
+  <section class="py-5 bg-white">
+    <div class="container">
+      <h2 class="text-center mb-4 text-primary">Your Learning Journey</h2>
+      <div class="row text-center">
+        <div class="col-md-3">
+          <i class="fas fa-play-circle fa-2x text-primary mb-2"></i>
+          <h5>Start with Basics</h5>
+          <p>Get introduced to foundational concepts & tools.</p>
+        </div>
+        <div class="col-md-3">
+          <i class="fas fa-tools fa-2x text-primary mb-2"></i>
+          <h5>Hands-on Projects</h5>
+          <p>Build real-world applications & mini-projects.</p>
+        </div>
+        <div class="col-md-3">
+          <i class="fas fa-certificate fa-2x text-primary mb-2"></i>
+          <h5>Earn Certificates</h5>
+          <p>Get certified as you complete each course module.</p>
+        </div>
+        <div class="col-md-3">
+          <i class="fas fa-briefcase fa-2x text-primary mb-2"></i>
+          <h5>Job Ready</h5>
+          <p>Access placement support, resume reviews & mock interviews.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- roadmap end -->
+
+  <!-- Highlights Section Start -->
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 text-primary">✨ Why Choose TechAcademy?</h2>
+    <div class="row row-cols-1 row-cols-md-4 g-4 text-center">
+
+      <!-- Highlight 1 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-chalkboard-user fa-2x text-primary mb-3"></i>
+            <h5 class="card-title">Expert Instructors</h5>
+            <p class="card-text">Learn from industry veterans with real-world experience and a passion for teaching.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight 2 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-laptop-code fa-2x text-success mb-3"></i>
+            <h5 class="card-title">Hands-on Projects</h5>
+            <p class="card-text">Apply your knowledge with real-time assignments and capstone projects.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight 3 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-certificate fa-2x text-warning mb-3"></i>
+            <h5 class="card-title">Industry Certification</h5>
+            <p class="card-text">Earn recognized certificates that boost your resume and job opportunities.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight 4 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm">
+          <div class="card-body">
+            <i class="fa-solid fa-clock fa-2x text-danger mb-3"></i>
+            <h5 class="card-title">Flexible Learning</h5>
+            <p class="card-text">Access courses anytime, anywhere with flexible schedules and lifetime access.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- Highlights Section End -->
+
+  <!-- Offers Section Start -->
+  <div class="container mt-5">
+    <h2 class="text-center mb-4 text-primary">🔥 Special Offers for You!</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+      <!-- Offer Card 1 -->
+      <div class="col">
+        <div class="card h-100 border-success shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-primary"><i class="fa-solid fa-tag"></i> 30% OFF on Python Course</h5>
+            <p class="card-text">Enroll in our Python Mastery course this month and get 30% off. Offer valid till June
+              30th!</p>
+            <a href="courses.html" class="btn btn-outline-success">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer Card 2 -->
+      <div class="col">
+        <div class="card h-100 border-warning shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-primary"><i class="fa-solid fa-gift"></i> Free Trial Class</h5>
+            <p class="card-text">Get one free live session for any beginner-level course. Try before you commit!</p>
+            <a href="register.html" class="btn btn-outline-warning">Book Free Trial</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Offer Card 3 -->
+      <div class="col">
+        <div class="card h-100 border-danger shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-primary"><i class="fa-solid fa-certificate text-primary"></i> Certification
+              Included</h5>
+            <p class="card-text">All premium courses now include a free completion certificate worth ₹999 at no extra
+              cost.</p>
+            <a href="courses.html" class="btn btn-outline-danger">View Courses</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- Offers Section End -->
+
+  <!-- certifications start-->
+  <section class="py-5 bg-light">
+    <div class="container text-center">
+      <h2 class="mb-4 text-primary">Earn Recognized Certificates</h2>
+      <p class="lead">Boost your resume and stand out in job applications with industry-recognized certificates.</p>
+      <img src="Assests/images/certificate.avif" alt="Certificate Sample" class="img-fluid"
+        style="max-width: 600px; border: 2px solid #ccc;">
+    </div>
+  </section>
+  <!-- certifications end -->
+
+  <!-- companies start-->
+  <section class="py-5 text-center">
+    <div class="container">
+      <h2 class="mb-4 text-primary">Our Students Work At</h2>
+      <div class="row justify-content-center align-items-center">
+        <div class="col-4 col-md-2 mb-3">
+          <img src="Assests/images/google.avif" alt="Google" class="img-fluid">
+        </div>
+        <div class="col-4 col-md-2 mb-3">
+          <img src="Assests/images/amazon-logo.avif" alt="Amazon" class="img-fluid">
+        </div>
+        <div class="col-4 col-md-2 mb-3">
+          <img src="Assests/images/tata-logo.jpeg" alt="TCS" class="img-fluid">
+        </div>
+        <div class="col-4 col-md-2 mb-3">
+          <img src="Assests/images/Wipro-logo.jpg" alt="Wipro" class="img-fluid">
+        </div>
+        <div class="col-4 col-md-2 mb-3">
+          <img src="Assests/images/Infosys-logo.jpg" alt="Infosys" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- companies end -->
+
+
+
+  <!-- Prices Section Start -->
+  <div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">📘 Course Prices</h2>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+
+      <!-- Price Card 1 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Web Development</h5>
+            <p class="card-text">₹3,999</p>
+            <p class="text-muted">Duration: 2 Months</p>
+            <p>Includes HTML, CSS, JS, Bootstrap & React</p>
+            <a href="login.html" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price Card 2 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Python Programming</h5>
+            <p class="card-text">₹3,999</p>
+            <p class="text-muted">Duration: 2 Months</p>
+            <p>Complete Python + Projects + Certificate</p>
+            <a href="login.html" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price Card 3 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Data Science</h5>
+            <p class="card-text">₹5,999</p>
+            <p class="text-muted">Duration: 3 Months</p>
+            <p>Data Analysis, ML, Python, Visualization</p>
+            <a href="login.html" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price Card 4 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">Java Programming</h5>
+            <p class="card-text">₹5,499</p>
+            <p class="text-muted">Duration: 3 Months</p>
+            <p>Core + Advanced Java with Live Projects</p>
+            <a href="login.html" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Price Card 5 -->
+      <div class="col">
+        <div class="card h-100 border-0 shadow-sm text-center">
+          <div class="card-body">
+            <h5 class="card-title">DevOps</h5>
+            <p class="card-text">₹5,999</p>
+            <p class="text-muted">Duration: 2 Months</p>
+            <p>CI/CD, Docker, Jenkins, AWS, Kubernetes</p>
+            <a href="login.html" class="btn btn-primary">Enroll Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  <!-- Prices Section End -->
+
+  <!-- awards & recognition start -->
+  <section class="py-5 bg-white">
+    <div class="container text-center">
+      <h2 class="mb-4 text-primary">Awards & Recognition</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fa-solid fa-trophy fa-2x text-warning mb-3"></i>
+              <h5 class="card-title">Best Online Learning Platform 2024</h5>
+              <p class="card-text">Awarded by the National EdTech Council for excellence in virtual learning innovation.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fa-solid fa-award fa-2x text-primary mb-3"></i>
+              <h5 class="card-title">Top Startup in Education Sector</h5>
+              <p class="card-text">Recognized by Startup India for impactful contributions to tech education in 2023.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm h-100">
+            <div class="card-body">
+              <i class="fa-solid fa-medal fa-2x text-success mb-3"></i>
+              <h5 class="card-title">Innovation in Curriculum Design</h5>
+              <p class="card-text">Honored by EdTech Review for modern and student-friendly curriculum development.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- awards & recognition end -->
+
+  <!-- Footer start-->
+  <footer class="bg-dark text-white mt-5">
+    <div class="container py-4">
+      <div class="row">
+        <!-- About -->
+        <div class="col-md-4 mb-3">
+          <h5>About TechAcademy</h5>
+          <p style="text-align: justify;">TechAcademy is a leading online platform offering industry-relevant tech
+            courses to help students and
+            professionals upskill and succeed in the digital world.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-md-4 mb-3">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="index.html" class="text-white text-decoration-none">Home</a></li>
+            <li><a href="courses.html" class="text-white text-decoration-none">Courses</a></li>
+            <li><a href="instructors.html" class="text-white text-decoration-none">Instructors</a></li>
+            <li><a href="contact.html" class="text-white text-decoration-none">contact</a></li>
+            <li><a href="login.html" class="text-white text-decoration-none">Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="col-md-4 mb-3">
+          <h5>Contact Us</h5>
+          <p><i class="fa-solid fa-envelope"></i> support@techacademy.com</p>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-solid fa-location-dot"></i> Hyderabad, India</p>
+          <div>
+            <a href="#" class="text-white me-2"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white me-2"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+      <hr class="bg-light" />
+      <p class="text-center mb-0">&copy; 2025 TechAcademy. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- footer end -->
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
